@@ -1,0 +1,14 @@
+# Secretos
+.env
+
+# Entorno virtual
+venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+gastos.csv
+
+# Editor
+.vscode/
